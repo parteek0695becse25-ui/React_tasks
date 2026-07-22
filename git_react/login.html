@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .nav {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgb(187, 195, 245);
+            box-shadow: 0 0 20px rgba(120, 130, 255, .5);
+            z-index: 1000;
+        }
+
+        .text h1 {
+            font-size: 32px;
+            font-family: cursive;
+            transition: 0.5s;
+        }
+
+        .text h1:hover {
+            font-size: 32px;
+            font-family: cursive;
+            text-decoration: underline;
+            transform: scale(1.3);
+        }
+
+        .nav .btn {
+            margin: 0 10px;
+        }
+
+        .nav .btn a {
+            text-decoration: none;
+            color: black;
+            padding: 10px 22px;
+            border: 2px solid black;
+            border-radius: 50px;
+            background: rgb(173, 206, 247);
+            transition: .3s;
+            font-weight: bold;
+        }
+
+        .nav .btn a:hover {
+            background: black;
+            color: white;
+            box-shadow: 0 0 20px rgb(95, 248, 248);
+        }
+
+        .logo {
+            font-size: 30px;
+        }
+
+        .view {
+            position: fixed;
+            padding-top: 90px;
+            padding-left: 550px;
+            text-align: center;
+            height: 89vh;
+            width: 100vw;
+            background-color: rgb(176, 176, 255);
+        }
+
+        .login{
+            background-color: rgb(226, 196, 255);
+            transition: 0.3s;
+            height: 500px;
+            width: 400px;
+            border-radius: 20px;
+            padding: 20px;
+            margin-top: -30px;
+
+        }
+        .login:hover{
+            background-color: rgb(218, 182, 251);
+            height: 500px;
+            width: 400px;
+            border-radius: 20px;
+            padding: 20px;
+            margin-top: px;
+            box-shadow: 0px 0px 30px 10px rgb(72, 72, 72);
+            transform: scale(1.05);
+        }
+        input{
+            font-size: 15px;
+            border: 2px solid black;
+            border-radius: 50px;
+            padding: 5px;
+            padding-left: 30px;
+            width: 300px;
+            margin-top: 40px;
+            height: 45px;
+            transition: 0.3s;
+        }
+        input:hover{
+            border: 2px solid black;
+            border-radius: 50px;
+            padding: 5px;
+            width: 300px;
+            margin-top: 40px;
+            height: 45px;
+            transform: scale(1.05);
+            padding-left: 30px;
+
+
+        }
+        .pass{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s;
+            margin-left: -20px;
+        }
+        .pass:hover i{
+            transform: scale(1.05);
+        }
+
+        i{
+            margin-left: -35px;
+            margin-top: 40px;
+            transition: 0s;
+        }
+        .login p{
+            padding-top: 10px;
+            color: white;
+        }
+        .login p span{
+            color: yellow;
+        }
+        .login p span:hover{
+            color: yellow;
+            text-decoration: underline 2px;
+        }
+        button{
+            border: 2px solid black;
+            border-radius: 50px;
+            padding: 5px;
+            width: 300px;
+            margin-top: 30px;
+            height: 45px;
+            cursor: pointer;
+            background-color: rgb(233, 172, 255);
+            transition: 0.3s;
+
+        }
+        button:hover{
+            border: 2px solid black;
+            border-radius: 50px;
+            padding: 5px;
+            width: 300px;
+            margin-top: 30px;
+            height: 45px;
+            cursor: pointer;
+            background-color: rgb(0, 0, 0);
+            color: white;
+            transform: scale(1.05);
+
+        }
+        
+    </style>
+</head>
+
+<body>
+    <nav class="nav">
+
+        <div class="text">
+            <h1>Parteek</h1>
+        </div>
+
+        <div class="btn">
+            <a href="">Home</a>
+        </div>
+
+        <div class="btn">
+            <a href="">About</a>
+        </div>
+
+        <div class="btn">
+            <a href="">Account</a>
+        </div>
+
+        <div class="btn">
+            <a href="">Contact</a>
+        </div>
+
+        <div class="logo">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+    </nav>
+
+    <section class="view">
+        <div class="login">
+            <h1>LOGIN</h1>
+            <input type="text" name="" id="" placeholder="Enter Your Name"><br>
+            <input type="email" name="" id="" placeholder="Enter Your E-Mail"><br>
+            <div class="pass">
+                <input type="password" name="" id="" placeholder="Enter Your Password"><i class="fa-solid fa-eye"></i><br>
+            </div>
+            
+            <button id="#">LOGIN</button>
+            <p>Forgot Password?</p>
+            <p>Don't have an Account? <span>Sign Up</span></p>
+            
+        </div>
+        <div class="c1"></div>
+        <div class="c2"></div>
+    </section>
+</body>
+
+</html>
